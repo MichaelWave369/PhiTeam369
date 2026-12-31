@@ -1,0 +1,51 @@
+{
+  "version": "0.3",
+  "status": "visual-development",
+  "source_anchor": "assets/concept/porchrunner-heli-v001.webp",
+  "assets": [
+    {
+      "id": "VAN-01-V002",
+      "path": "assets/development/porchrunner-turnaround-v002.webp",
+      "asset_ref": "VAN-01",
+      "kind": "four-view-turnaround",
+      "status": "candidate",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "15a6a027790a911b0bdf88df8f715a12d700c38711bef826969b5df16a019f99",
+      "beats": []
+    },
+    {
+      "id": "E001-KEYFRAMES-V001",
+      "path": "assets/development/e001-keyframes-v001.webp",
+      "asset_ref": "SET-03",
+      "kind": "selected-beat-keyframes",
+      "status": "candidate",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "0750730442a86349d22a1d149e90b5cd92601f36307c69c1dbb2d0cebd641c42",
+      "beats": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "MINDS-V001",
+      "path": "assets/development/fictional-minds-v001.webp",
+      "asset_ref": "HERO-02-07",
+      "kind": "six-silhouette-study",
+      "status": "candidate",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "541fba5d55c9cb22b5d99d58e02b5f0590221bc42becfbab92e72929d46be388",
+      "beats": []
+    }
+  ]
+}

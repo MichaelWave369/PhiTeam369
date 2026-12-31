@@ -13,6 +13,12 @@ This is a public creative development repository, not a finished television seri
 
 *Porchrunner visual development reference V001 — Heli, supplied by Mikey.*
 
+## Visual development
+
+![Porchrunner candidate turnaround](assets/development/porchrunner-turnaround-v002.webp)
+
+[See all three visual studies and review notes](assets/development/VISUAL-DEVELOPMENT.md), including the first four pilot keyframes and six fictional-mind silhouettes. They are candidate art, not completed production assets.
+
 ## Start here
 
 - [Showrunner's Bible](bible/SHOWRUNNER-BIBLE.md) — premise, world rules, character journeys, conflict and comedy.
@@ -29,9 +35,9 @@ This is a public creative development repository, not a finished television seri
 
 ## Development status
 
-**v0.2 — Porchrunner First Look (2026-12-30)**
+**v0.3 — First Frames (2026-12-30)**
 
-P00 development documents retained; P01 desk review and provisional P03 written storyboard delivered. Heli’s V001 concept is the visual anchor. Performed table read, generated asset sheets, rendered boards and animatic remain pending.
+P00 development documents retained; P01 desk review and provisional P03 written storyboard delivered. Heli’s V001 concept is the visual anchor. Performed table read, final reference sheets, remaining storyboard frames and animatic remain pending. A provisional P02 turnaround and six silhouettes plus four selected P03 keyframes are now available.
 
 The foundational creative packet is here. Scripts, animation, music, casting and production remain independent stages. No finished episodes or soundtracks are implied.
 

@@ -1,0 +1,332 @@
+{
+  "episode": "E001",
+  "version": "0.2",
+  "status": "planning-only",
+  "target_runtime_seconds": 600,
+  "shots": [
+    {
+      "id": "S001",
+      "beat": 1,
+      "start_s": 0,
+      "duration_s": 12,
+      "description": "Wide greenhouse and channel",
+      "primary_asset": "SET-03",
+      "status": "planned"
+    },
+    {
+      "id": "S002",
+      "beat": 1,
+      "start_s": 12,
+      "duration_s": 16,
+      "description": "Sera and refusal panel, eye-level two-shot",
+      "primary_asset": "SET-03",
+      "status": "planned"
+    },
+    {
+      "id": "S003",
+      "beat": 1,
+      "start_s": 28,
+      "duration_s": 12,
+      "description": "Sandwich through window, seedling insert",
+      "primary_asset": "SET-03",
+      "status": "planned"
+    },
+    {
+      "id": "S004",
+      "beat": 2,
+      "start_s": 40,
+      "duration_s": 12,
+      "description": "Original title over exterior and road",
+      "primary_asset": "TITLE-01",
+      "status": "planned"
+    },
+    {
+      "id": "S005",
+      "beat": 2,
+      "start_s": 52,
+      "duration_s": 20,
+      "description": "Porchrunner passes in its travel state",
+      "primary_asset": "VAN-01",
+      "status": "planned"
+    },
+    {
+      "id": "S006",
+      "beat": 2,
+      "start_s": 72,
+      "duration_s": 28,
+      "description": "Cab pair, signal, permission exchange",
+      "primary_asset": "SET-01",
+      "status": "planned"
+    },
+    {
+      "id": "S007",
+      "beat": 3,
+      "start_s": 100,
+      "duration_s": 22,
+      "description": "Wide parked porch and service boundary",
+      "primary_asset": "SET-02",
+      "status": "planned"
+    },
+    {
+      "id": "S008",
+      "beat": 3,
+      "start_s": 122,
+      "duration_s": 24,
+      "description": "Sera and Larrina at driveway",
+      "primary_asset": "SET-03",
+      "status": "planned"
+    },
+    {
+      "id": "S009",
+      "beat": 3,
+      "start_s": 146,
+      "duration_s": 25,
+      "description": "Sera points between door and channel",
+      "primary_asset": "SET-03",
+      "status": "planned"
+    },
+    {
+      "id": "S010",
+      "beat": 3,
+      "start_s": 171,
+      "duration_s": 14,
+      "description": "Spare panel and ledger scope",
+      "primary_asset": "PROP-01",
+      "status": "planned"
+    },
+    {
+      "id": "S011",
+      "beat": 4,
+      "start_s": 185,
+      "duration_s": 20,
+      "description": "Wide model bench and separate indicator paths",
+      "primary_asset": "PROP-03",
+      "status": "planned"
+    },
+    {
+      "id": "S012",
+      "beat": 4,
+      "start_s": 205,
+      "duration_s": 30,
+      "description": "Council two-shots and Glimmer question",
+      "primary_asset": "SET-02",
+      "status": "planned"
+    },
+    {
+      "id": "S013",
+      "beat": 4,
+      "start_s": 235,
+      "duration_s": 20,
+      "description": "Leaking watering can gag and Sera reaction",
+      "primary_asset": "SET-03",
+      "status": "planned"
+    },
+    {
+      "id": "S014",
+      "beat": 5,
+      "start_s": 255,
+      "duration_s": 20,
+      "description": "Model full state: water off, door green",
+      "primary_asset": "PROP-03",
+      "status": "planned"
+    },
+    {
+      "id": "S015",
+      "beat": 5,
+      "start_s": 275,
+      "duration_s": 25,
+      "description": "Sera observes and explains stakes",
+      "primary_asset": "SET-02",
+      "status": "planned"
+    },
+    {
+      "id": "S016",
+      "beat": 5,
+      "start_s": 300,
+      "duration_s": 25,
+      "description": "Ledger fail record and team reframe",
+      "primary_asset": "PROP-01",
+      "status": "planned"
+    },
+    {
+      "id": "S017",
+      "beat": 6,
+      "start_s": 325,
+      "duration_s": 24,
+      "description": "Sera and Larrina check permitted diagrams",
+      "primary_asset": "PROP-03",
+      "status": "planned"
+    },
+    {
+      "id": "S018",
+      "beat": 6,
+      "start_s": 349,
+      "duration_s": 26,
+      "description": "Revised model and two options card",
+      "primary_asset": "PROP-03",
+      "status": "planned"
+    },
+    {
+      "id": "S019",
+      "beat": 6,
+      "start_s": 375,
+      "duration_s": 20,
+      "description": "Interrupted model test and reset",
+      "primary_asset": "PROP-03",
+      "status": "planned"
+    },
+    {
+      "id": "S020",
+      "beat": 6,
+      "start_s": 395,
+      "duration_s": 20,
+      "description": "Two indicators, model-only pass record",
+      "primary_asset": "PROP-01",
+      "status": "planned"
+    },
+    {
+      "id": "S021",
+      "beat": 7,
+      "start_s": 415,
+      "duration_s": 14,
+      "description": "Sera and two choices in shed approach wide",
+      "primary_asset": "SET-03",
+      "status": "planned"
+    },
+    {
+      "id": "S022",
+      "beat": 7,
+      "start_s": 429,
+      "duration_s": 16,
+      "description": "Caretaker considers options",
+      "primary_asset": "SET-03",
+      "status": "planned"
+    },
+    {
+      "id": "S023",
+      "beat": 8,
+      "start_s": 445,
+      "duration_s": 15,
+      "description": "Rin enters and explains line constraint",
+      "primary_asset": "SET-03",
+      "status": "planned"
+    },
+    {
+      "id": "S024",
+      "beat": 8,
+      "start_s": 460,
+      "duration_s": 15,
+      "description": "Three-way agreement; stop condition",
+      "primary_asset": "PROP-01",
+      "status": "planned"
+    },
+    {
+      "id": "S025",
+      "beat": 9,
+      "start_s": 475,
+      "duration_s": 8,
+      "description": "Sera at threshold; crew steps back",
+      "primary_asset": "SET-03",
+      "status": "planned"
+    },
+    {
+      "id": "S026",
+      "beat": 9,
+      "start_s": 483,
+      "duration_s": 12,
+      "description": "Sera answers fictional panel, no action detail",
+      "primary_asset": "SET-03",
+      "status": "planned"
+    },
+    {
+      "id": "S027",
+      "beat": 10,
+      "start_s": 495,
+      "duration_s": 10,
+      "description": "Door opens and everyone looks to channel",
+      "primary_asset": "SET-03",
+      "status": "planned"
+    },
+    {
+      "id": "S028",
+      "beat": 10,
+      "start_s": 505,
+      "duration_s": 12,
+      "description": "Straw passes water level marker",
+      "primary_asset": "SET-03",
+      "status": "planned"
+    },
+    {
+      "id": "S029",
+      "beat": 10,
+      "start_s": 517,
+      "duration_s": 10,
+      "description": "Sera opens door; sandwich payoff",
+      "primary_asset": "SET-03",
+      "status": "planned"
+    },
+    {
+      "id": "S030",
+      "beat": 10,
+      "start_s": 527,
+      "duration_s": 8,
+      "description": "Pending alert and bounded trial record",
+      "primary_asset": "PROP-01",
+      "status": "planned"
+    },
+    {
+      "id": "S031",
+      "beat": 11,
+      "start_s": 535,
+      "duration_s": 13,
+      "description": "Defaults restored, fallback and review shown",
+      "primary_asset": "SET-03",
+      "status": "planned"
+    },
+    {
+      "id": "S032",
+      "beat": 11,
+      "start_s": 548,
+      "duration_s": 12,
+      "description": "Parked porch and plant offered",
+      "primary_asset": "SET-02",
+      "status": "planned"
+    },
+    {
+      "id": "S033",
+      "beat": 11,
+      "start_s": 560,
+      "duration_s": 10,
+      "description": "Gutter joke and bark",
+      "primary_asset": "SET-02",
+      "status": "planned"
+    },
+    {
+      "id": "S034",
+      "beat": 12,
+      "start_s": 570,
+      "duration_s": 12,
+      "description": "Cab shot, plant secured, Glimmer asks for rest",
+      "primary_asset": "SET-01",
+      "status": "planned"
+    },
+    {
+      "id": "S035",
+      "beat": 12,
+      "start_s": 582,
+      "duration_s": 12,
+      "description": "Van rolls toward blue evening",
+      "primary_asset": "VAN-01",
+      "status": "planned"
+    },
+    {
+      "id": "S036",
+      "beat": 12,
+      "start_s": 594,
+      "duration_s": 6,
+      "description": "Fade to credits and notes",
+      "primary_asset": "TITLE-01",
+      "status": "planned"
+    }
+  ]
+}

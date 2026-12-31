@@ -9,6 +9,8 @@ An episode should feel like an improvised dance between people who understand on
 
 ## 2. Visual development
 
+**V001 supersedes the earlier van silhouette direction:** see [Heli’s Porchrunner concept](../assets/concept/PORCHRUNNER.md). The table below retains early asset briefs as historical starting points; VAN-01 exterior and porch references now take priority from V001. Travel scenes must depict the swing secured and unoccupied.
+
 Use original design drawings and consistent reference sheets once illustrations are commissioned. The following is a written design direction, not an approved image asset.
 
 - **Look:** hand-crafted retro-future adventure; practical utility equipment, weathered enamel, tactile fabrics, copper fasteners, warm everyday textures. Light and slight dimensional impossibilities rather than endless chrome. Filmic contrast with readable expressions.
@@ -108,7 +110,7 @@ Target 10:00 inclusive of titles but excluding optional stinger; adjust after re
 | P07 | Sound mix, grade, captions and metadata | Review full master, accessibility, rights, audio, image, factual labels |
 | P08 | Release review | Owner approval, final publication files and separate story/canon receipts |
 
-All rungs are pending except delivery of P00 development documents. A check of repository structure does not mean a script is artistically approved. No automation may publish an episode or generate new media merely because this document exists. Use a stop/revise/accept decision at each rung.
+P00 development documents, P01 desk review and a provisional shot-by-shot P03 planning artifact are delivered. Performed table read, full P02 asset sheets, rendered storyboard panels and subsequent production rungs are pending. A check of repository structure does not mean a script is artistically approved. No automation may publish an episode or generate new media merely because this document exists. Use a stop/revise/accept decision at each rung.
 
 ## 8. Editor's cut checklist
 

@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "release": "v0.1",
+  "season": "S01",
+  "branches": [
+    {
+      "id": "prime",
+      "parent": null,
+      "diverges_after": null,
+      "status": "development"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "E001",
+      "title": "The Door That Asked",
+      "branch": "prime",
+      "status": "script-draft",
+      "source": "episodes/season-01/E001-THE-DOOR-THAT-ASKED.md",
+      "depends_on": []
+    },
+    {
+      "id": "E002",
+      "title": "Nine Bad Bridges",
+      "branch": "prime",
+      "status": "outline",
+      "source": "episodes/season-01/SEASON-OUTLINE.md",
+      "depends_on": [
+        "E001"
+      ]
+    },
+    {
+      "id": "E003",
+      "title": "A Quiet Frequency",
+      "branch": "prime",
+      "status": "outline",
+      "source": "episodes/season-01/SEASON-OUTLINE.md",
+      "depends_on": [
+        "E001"
+      ]
+    },
+    {
+      "id": "E004",
+      "title": "Keys on the Inside",
+      "branch": "prime",
+      "status": "outline",
+      "source": "episodes/season-01/SEASON-OUTLINE.md",
+      "depends_on": [
+        "E001"
+      ]
+    },
+    {
+      "id": "E005",
+      "title": "The Great Signal Mix-Up",
+      "branch": "prime",
+      "status": "outline",
+      "source": "episodes/season-01/SEASON-OUTLINE.md",
+      "depends_on": [
+        "E002"
+      ]
+    },
+    {
+      "id": "E006",
+      "title": "The World Beneath the Roots",
+      "branch": "prime",
+      "status": "outline",
+      "source": "episodes/season-01/SEASON-OUTLINE.md",
+      "depends_on": [
+        "E003"
+      ]
+    },
+    {
+      "id": "E007",
+      "title": "The Day Nothing Got Built",
+      "branch": "prime",
+      "status": "outline",
+      "source": "episodes/season-01/SEASON-OUTLINE.md",
+      "depends_on": [
+        "E006"
+      ]
+    },
+    {
+      "id": "E008",
+      "title": "The Other Side of Bellweather",
+      "branch": "prime",
+      "status": "outline",
+      "source": "episodes/season-01/SEASON-OUTLINE.md",
+      "depends_on": [
+        "E001"
+      ],
+      "retells": "E001"
+    },
+    {
+      "id": "E009",
+      "title": "The Perfect Route",
+      "branch": "prime",
+      "status": "outline",
+      "source": "episodes/season-01/SEASON-OUTLINE.md",
+      "depends_on": [
+        "E004",
+        "E008"
+      ]
+    },
+    {
+      "id": "E010",
+      "title": "The Empty Chair",
+      "branch": "prime",
+      "status": "outline",
+      "source": "episodes/season-01/SEASON-OUTLINE.md",
+      "depends_on": [
+        "E004"
+      ]
+    },
+    {
+      "id": "E011",
+      "title": "Who Holds the Switch?",
+      "branch": "prime",
+      "status": "outline",
+      "source": "episodes/season-01/SEASON-OUTLINE.md",
+      "depends_on": [
+        "E009"
+      ]
+    },
+    {
+      "id": "E012",
+      "title": "First Light, Again",
+      "branch": "prime",
+      "status": "outline",
+      "source": "episodes/season-01/SEASON-OUTLINE.md",
+      "depends_on": [
+        "E007",
+        "E010",
+        "E011"
+      ]
+    }
+  ]
+}

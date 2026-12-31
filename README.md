@@ -17,7 +17,11 @@ This is a public creative development repository, not a finished television seri
 
 ![Porchrunner candidate turnaround](assets/development/porchrunner-turnaround-v002.webp)
 
-[See all three visual studies and review notes](assets/development/VISUAL-DEVELOPMENT.md), including the first four pilot keyframes and six fictional-mind silhouettes. They are candidate art, not completed production assets.
+[See all four visual studies and review notes](assets/development/VISUAL-DEVELOPMENT.md), including the first four pilot keyframes and six fictional-mind silhouettes, and Juno’s dedicated character sheet. They are candidate art, not completed production assets.
+
+![Juno the Porch Rep, candidate character development sheet](assets/development/juno-porch-rep-v001.webp)
+
+[Juno — The Porch Rep](assets/development/JUNO.md), founding creative collaborator in the genesis and a central member of the fictional ensemble.
 
 ## Start here
 
@@ -35,7 +39,7 @@ This is a public creative development repository, not a finished television seri
 
 ## Development status
 
-**v0.3 — First Frames (2026-12-30)**
+**v0.3.1 — The Lady in Green (2026-12-30)**
 
 P00 development documents retained; P01 desk review and provisional P03 written storyboard delivered. Heli’s V001 concept is the visual anchor. Performed table read, final reference sheets, remaining storyboard frames and animatic remain pending. A provisional P02 turnaround and six silhouettes plus four selected P03 keyframes are now available.
 

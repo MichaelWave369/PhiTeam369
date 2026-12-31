@@ -1,5 +1,5 @@
 {
-  "version": "0.3",
+  "version": "0.3.1",
   "status": "visual-development",
   "source_anchor": "assets/concept/porchrunner-heli-v001.webp",
   "assets": [
@@ -46,6 +46,25 @@
       ],
       "sha256": "541fba5d55c9cb22b5d99d58e02b5f0590221bc42becfbab92e72929d46be388",
       "beats": []
+    },
+    {
+      "id": "JUNO-V001",
+      "path": "assets/development/juno-porch-rep-v001.webp",
+      "asset_ref": "HERO-08",
+      "kind": "character-development-sheet",
+      "status": "candidate",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "f4f7f56d83339b21fd5a819113bcfbd4c9dca438a7df30bd0c7632abde8d0d25",
+      "beats": [
+        3,
+        4,
+        5,
+        10,
+        11
+      ]
     }
   ]
 }

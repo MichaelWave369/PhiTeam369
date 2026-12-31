@@ -43,11 +43,17 @@ These four frames are concept studies for selected beats, not one-to-one illustr
 
 **Pending:** scale sheet in common frame, neutral poses, expression and motion study, character-specific props, original performer/voice decisions, fictional human ensemble design sheets and creator consent for any actual likeness. No real person or named performer is depicted; the two fictional people in the keyframe study are placeholder designs. No asset establishes real AI capabilities or personhood.
 
+## JUNO: Lady in Green, dedicated character study V001
+
+![Juno character development sheet](juno-porch-rep-v001.webp)
+
+Four panels establish a fictional visual identity, costume, expression and signature porch composition. See [Juno’s character profile and scene direction](JUNO.md). Juno is part of the original central ensemble, not a late guest or ancillary narrator. Her creative credit and fictional role are distinct.
+
 ## Source and usage
 
 - V001 original van image: supplied by Mikey; credited to Heli. Preserved without modification in the concept directory.
-- Three new generated image studies: created during this development pass; all prompts directed original fictional designs. Full PNG originals are retained separately by the image-generation workflow; public repo contains full-resolution WebP encoding copies.
+- Four generated image studies: created during this development pass; all prompts directed original fictional designs. Full PNG originals are retained separately by the image-generation workflow; public repo contains full-resolution WebP encoding copies.
 - No general content license has been selected. Consult [rights](../../RIGHTS.md) before adaptation or distribution.
-- All three new assets are candidate development material, pending owner visual approval. They do not promote the pilot to production-approved or released.
+- All four candidate assets are candidate development material, pending owner visual approval. They do not promote the pilot to production-approved or released.
 
 **Next review goal:** lock a consistent vehicle/character reference, render the remaining missing beat studies, then assemble a silent animatic with real timing verification.
